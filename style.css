@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(280deg,rgba(11, 200, 184, 0.448),pink);
+    display: grid;
+    place-content: center;
+}
+.header{
+    width: 100%;
+    height: 60px;
+    background: rgb(20, 214, 179);
+    display: grid;
+    place-content: center;
+    top: 0; 
+}
+.header p{
+    font-weight: 510;
+    color: black;
+}
+.container{
+    width: 800px;
+    height: 800px;
+    background: white;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 0.9em;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 3px 3px 3px rgba(128, 128, 128, 0.947);
+}
+.container .background{
+    width: 50%;
+    height: 100%;
+    background: url('hostel.png');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+   
+}
+.container .form-container{ 
+    width: 50%;
+    height: 100%;
+    padding: 5px;
+
+}
+.container .form-container .form-title{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 0.5em;
+}
+.container .form-container .form-title h2{
+    color: transparent;
+    background: linear-gradient(210deg,rgb(153, 27, 84),rgb(28, 111, 144));
+    background-clip: text;
+}
+.container .form-container .form-title p{
+    font-size: 0.8em;
+    color: gray;
+}
+.container .form-container form{
+    width: 100%;
+    padding-top: 20px;
+    
+    display: grid;
+    align-items: start;
+    justify-content: start;
+    gap: 0.9em;
+}
+.container .form-container form button{
+    margin-top: 5px;
+    width: 60%;
+    padding: 5px;
+    background: rgb(20, 214, 179);
+    color: white;
+    outline: none;
+    border: 2px solid rgb(20, 214, 179);
+    font-size: 1em;
+    font-weight: 510;
+    border-radius: 4px;
+    cursor:pointer;
+}   
+    
+.form-container form .input-field{
+    width: 100%;
+}
+.form-container form .input-field label{
+    font-size: 0.9em;
+    font-weight: 510;
+}
+
+.form-container form .input-field input,
+.form-container form .input-field select{
+    width: 100%;
+    margin-top: 5px;
+    padding: 6px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+}
+.form-container form button{
+    margin-top: 30px;
+    width: 100%;
+    padding: 10px;
+    background: rgb(4, 152, 197);
+    color: white;
+    outline: none;
+    border: 2px solid rgba(22, 151, 243, 0.812);
+    font-size: 1em;
+    font-weight: 510;
+    border-radius: 4px;
+    cursor:pointer;
+}
+.form-container form .input-field:focus-within label{
+    color: rgb(22, 145, 122);
+}
+.form-container form .input-field:focus-within input,
+.form-container form .input-field:focus-within select{
+    border: 2px;
+
+}
+
